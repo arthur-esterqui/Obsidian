@@ -1,0 +1,17 @@
+{
+  "server": "https://api.note.sx",
+  "uid": "0f8f469db156ff58b581aa6f2ea9e22e",
+  "apiKey": "db1da73361f11e734551c87130428d4c",
+  "yamlField": "share",
+  "noteWidth": "",
+  "theme": "ITS Theme",
+  "themeMode": 0,
+  "titleSource": 0,
+  "removeYaml": true,
+  "removeBacklinksFooter": true,
+  "expiry": "",
+  "clipboard": true,
+  "shareUnencrypted": false,
+  "authRedirect": null,
+  "debug": 0
+}

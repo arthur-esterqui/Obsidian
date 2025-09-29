@@ -1,0 +1,6 @@
+---
+aliases:
+  - Sábio
+  - Vidente
+  - Lumin
+---

@@ -1,0 +1,308 @@
+{
+  "main": {
+    "id": "d04a673b16d15b38",
+    "type": "split",
+    "children": [
+      {
+        "id": "926636c89519360f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3e4b1865b60092aa",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Cosmologia/O Poder Primordial/Carga Divina/Carga Divina.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Carga Divina"
+            }
+          },
+          {
+            "id": "5b0ab721b3e70553",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "8a9649b28b1b8034",
+    "type": "split",
+    "children": [
+      {
+        "id": "5b2fda9fd0a4ef47",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "57f36d9538fb2c19",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "c89d70552373992a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fcb91b2865452263",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200
+  },
+  "right": {
+    "id": "0aedbab9dd0cfe39",
+    "type": "split",
+    "children": [
+      {
+        "id": "cf184a668957fe3e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f3f3e35f0021ab2d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "8fb8709d059d66ad",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "aca3ad372431f2df",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "a8e4b686bd65d0ff",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "600600ad598fba0f",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "a0d3cc3c77144c38",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "cd9244feffbe48f9",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "85d6e28e3df6ed6f",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "910493e1d63cf38f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Cosmologia/O Poder Primordial/Ether, o Imutável.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Ether, o Imutável"
+            }
+          },
+          {
+            "id": "7a03ff0870e47b60",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "b3d60d0e639e1475",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          },
+          {
+            "id": "bae0040676a0f8c6",
+            "type": "leaf",
+            "state": {
+              "type": "CALENDARIUM",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "CALENDARIUM"
+            }
+          }
+        ],
+        "currentTab": 11
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "obsidian-leaflet-plugin:Open Leaflet Map": false,
+      "obsidian42-brat:BRAT": false,
+      "digitalgarden:Digital Garden Publication Center": false,
+      "templater-obsidian:Templater": false,
+      "calendarium:Open Calendarium": false
+    }
+  },
+  "active": "5b0ab721b3e70553",
+  "lastOpenFiles": [
+    "Campanha/Geral.md",
+    "Cosmologia/O Poder Primordial/Eônicos/Érebo.md",
+    "Campanha",
+    "Cosmologia/O Poder Primordial/Carga Divina/Carga Divina.md",
+    "Em Branco/Eônico.md",
+    "Em Branco/Plano Mortal.md",
+    "Cosmologia/Planos/Untitled 1",
+    "Cosmologia/Planos/Eônicos",
+    "Cosmologia/Planos",
+    "Cosmologia/O Poder Primordial/Ether.md",
+    "Cosmologia/O Poder Primordial/Untitled",
+    "Cosmologia/O Poder Primordial/Carga Divina",
+    "Cosmologia/O Poder Primordial/Chamas Primordiais/Chamas Primordiais.md",
+    "Cosmologia/O Poder Primordial/Chamas Primordiais",
+    "Em Branco/Tocado-Pela-Luz.md",
+    "Em Branco/Tocado-Pelas-Trevas.md",
+    "Em Branco/Tocado-Pelas-Chamas.md",
+    "Culturas e Povos/Grupos e Facções/Valíria/Filhos de Ether.md",
+    "Culturas e Povos/Grupos e Facções/Valíria",
+    "Culturas e Povos/Grupos e Facções",
+    "Untitled 1.base",
+    "Cosmologia/Magia/Pulso do Mundo.md",
+    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Valíria.md",
+    "Culturas e Povos/Povos de Ordis/Ordis.md",
+    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Cidades/Ferrovila.md",
+    "Cosmologia/O Poder Primordial/Nox.md",
+    "Cosmologia/Forças Divinas/Arquitetos/Arquitetos.md",
+    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Cidades/Fulgúria.md",
+    "Em Branco/Érebo.md",
+    "Em Branco/Gwinmilla.md",
+    "Em Branco/Terras Livres.md",
+    "Em Branco/Veritas.md",
+    "Cosmologia/Magia/Amálgama.md",
+    "Em Branco/Vazio.md",
+    "Em Branco/Zurvan.md",
+    "Em Branco/Espinho Éreo.md",
+    "one-of-my-favorites-the-villain-is-finally-introduced-after-v0-gb456tvmgv8f1.webp",
+    "Untitled.canvas"
+  ]
+}
