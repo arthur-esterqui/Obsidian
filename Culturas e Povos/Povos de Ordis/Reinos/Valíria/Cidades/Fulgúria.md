@@ -35,7 +35,7 @@ Uma torre colossal feita de cristais infundidos de magia, criados a partir da cr
 
 #### **O [[Claustro da Luz]]**
 
-O maior templo de Ether em todo o mundo. Esta enorme estrutura de puro Pétrealux foi construída ao lado da colossal estátua do Primordial, ambas erguidas pelos Jaquiren em uma era de fé fervorosa. O Claustro é o principal centro de treinamento para os taumaturgos e clérigos da Legião e o local sagrado onde o **Ritual de Manifestação** é realizado. É aqui que o **Relicário de Candor** é treinado para se tornar o guardião do império e o campeão da Luz.
+O maior templo de Ether em todo o mundo. Esta enorme estrutura de puro Pétrealux foi construída ao lado da colossal estátua do Primordial, ambas erguidas pelos Jaquiren em uma era de fé fervorosa. O Claustro é o principal centro de treinamento para os taumaturgos e clérigos da Legião e o local sagrado onde o **Ritual de Manifestação** é realizado. É aqui que a **Relicária de [[Mitra]]** é treinada para se tornar o guardião do império e a campeã da Luz.
 
 #### **[[Fortaleza Dourada]]**
 

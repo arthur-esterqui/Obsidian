@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Cosmologia/O Poder Primordial/Carga Divina/Carga Divina.md",
+                "file": "Campanha/Geral.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Carga Divina"
+              "title": "Geral"
             }
           },
           {
@@ -31,8 +31,7 @@
               "title": "Graph view"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -264,12 +263,29 @@
       "calendarium:Open Calendarium": false
     }
   },
-  "active": "5b0ab721b3e70553",
+  "active": "3e4b1865b60092aa",
   "lastOpenFiles": [
     "Campanha/Geral.md",
+    "Untitled.canvas",
+    "Culturas e Povos/Povos de Ordis/Ordis.md",
+    "Em Branco/Aeton.md",
+    "Cosmologia/O Poder Primordial/Eônicos/Mitra.md",
     "Cosmologia/O Poder Primordial/Eônicos/Érebo.md",
-    "Campanha",
+    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Cidades/Fulgúria.md",
+    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Valíria.md",
+    "Eventos/Mundial/Abjuração.md",
+    "Geografia/Firmamento/Gume.md",
+    "Geografia/Gume.md",
+    "Eventos/Cosmológicos/Cisão.md",
+    "Em Branco/Nixian.md",
+    "Culturas e Povos/Grupos e Facções/Global/Cavaleiros Sombrios.md",
+    "Cavaleiros Sombrios.md",
+    "Em Branco/Lirinsol.md",
+    "Untitled 1.base",
+    "Untitled.base",
+    "Cosmologia/O Poder Primordial/Chamas Primordiais/Chamas Primordiais.md",
     "Cosmologia/O Poder Primordial/Carga Divina/Carga Divina.md",
+    "Campanha",
     "Em Branco/Eônico.md",
     "Em Branco/Plano Mortal.md",
     "Cosmologia/Planos/Untitled 1",
@@ -278,31 +294,13 @@
     "Cosmologia/O Poder Primordial/Ether.md",
     "Cosmologia/O Poder Primordial/Untitled",
     "Cosmologia/O Poder Primordial/Carga Divina",
-    "Cosmologia/O Poder Primordial/Chamas Primordiais/Chamas Primordiais.md",
     "Cosmologia/O Poder Primordial/Chamas Primordiais",
     "Em Branco/Tocado-Pela-Luz.md",
     "Em Branco/Tocado-Pelas-Trevas.md",
     "Em Branco/Tocado-Pelas-Chamas.md",
     "Culturas e Povos/Grupos e Facções/Valíria/Filhos de Ether.md",
     "Culturas e Povos/Grupos e Facções/Valíria",
-    "Culturas e Povos/Grupos e Facções",
-    "Untitled 1.base",
     "Cosmologia/Magia/Pulso do Mundo.md",
-    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Valíria.md",
-    "Culturas e Povos/Povos de Ordis/Ordis.md",
-    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Cidades/Ferrovila.md",
-    "Cosmologia/O Poder Primordial/Nox.md",
-    "Cosmologia/Forças Divinas/Arquitetos/Arquitetos.md",
-    "Culturas e Povos/Povos de Ordis/Reinos/Valíria/Cidades/Fulgúria.md",
-    "Em Branco/Érebo.md",
-    "Em Branco/Gwinmilla.md",
-    "Em Branco/Terras Livres.md",
-    "Em Branco/Veritas.md",
-    "Cosmologia/Magia/Amálgama.md",
-    "Em Branco/Vazio.md",
-    "Em Branco/Zurvan.md",
-    "Em Branco/Espinho Éreo.md",
-    "one-of-my-favorites-the-villain-is-finally-introduced-after-v0-gb456tvmgv8f1.webp",
-    "Untitled.canvas"
+    "one-of-my-favorites-the-villain-is-finally-introduced-after-v0-gb456tvmgv8f1.webp"
   ]
 }
