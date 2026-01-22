@@ -1,0 +1,8 @@
+- Um brawler
+- Tocado por uma divindade, que o protegeu durante a vida.
+- Vem de uma linhagem tocado por divindades
+- Todos da família que o ajudavam acabavam morrendo. Só o pai dele tá vivo
+- Ele era um mineiro e decidiu deixar aquela vida para se distanciar daquela divindade.
+- Ele quer perder a benção dessa divindade.
+- Ele é protegido por um Lorde Elemental da Vida
+- Ela mantém ele vivo, mesmo que tenha que tirar a vida de outros a seu redor.
